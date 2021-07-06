@@ -6,4 +6,5 @@
 * WebXR Device Information sent from Client to the Unity application (IPD & Resolution)
 * Controller Axis Input sent from WebXR to Unity app
 * HDRP Ray Tracing Sample
+* WebRTC Latency getStats() implmented on client site as opposed to chrome webrtc internals 
 
