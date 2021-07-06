@@ -5,4 +5,5 @@
 * Working implementation of Unity application running in Docker / headless Linux
 * WebXR Device Information sent from Client to the Unity application (IPD & Resolution)
 * Controller Axis Input sent from WebXR to Unity app
+* HDRP Ray Tracing Sample
 
